@@ -3,11 +3,11 @@
 
 ---
 
-> **Document Status:** Draft — For Review
-> **Version:** 1.0
-> **Date:** June 2026
-> **Prepared by:** Research Affairs
-> **Audience:** IT Dept
+> **Document Status:** Draft — For Review  
+> **Version:** 1.0  
+> **Date:** May 2026  
+> **Prepared by:** Research Affairs  
+> **Audience:** IT Dept  
 > **Classification:** Confidential — Internal Use Only
 
 ---
